@@ -1,0 +1,246 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#4f46e5,#7c3aed,#2563eb);
+  padding:20px;
+}
+
+.container{
+  width:100%;
+  max-width:1100px;
+  min-height:650px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  background:white;
+  border-radius:20px;
+  overflow:hidden;
+  box-shadow:0 20px 50px rgba(0,0,0,0.2);
+}
+
+/* Left Section */
+.left-section{
+  background:linear-gradient(rgba(79,70,229,0.9),rgba(37,99,235,0.9)),
+  url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80");
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:50px;
+  color:white;
+}
+
+.content h1{
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.content p{
+  font-size:18px;
+  line-height:1.7;
+  margin-bottom:15px;
+}
+
+/* Right Section */
+.right-section{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:40px;
+}
+
+.login-box{
+  width:100%;
+  max-width:400px;
+}
+
+.login-box h2{
+  text-align:center;
+  font-size:36px;
+  margin-bottom:10px;
+  color:#111827;
+}
+
+#msg{
+  min-height:24px;
+  text-align:center;
+  font-weight:bold;
+  margin-bottom:15px;
+}
+
+/* Inputs */
+.input-group{
+  width:100%;
+  display:flex;
+  align-items:center;
+  border:2px solid #ddd;
+  border-radius:12px;
+  padding:14px;
+  margin-bottom:20px;
+}
+
+.input-group i{
+  color:#ff6600;
+  margin-right:10px;
+}
+
+.input-group input{
+  width:100%;
+  border:none;
+  outline:none;
+  font-size:16px;
+}
+
+.password-group span{
+  cursor:pointer;
+  color:#666;
+}
+
+/* Options */
+.options{
+  display:flex;
+  justify-content:space-between;
+  margin-bottom:20px;
+  font-size:14px;
+}
+
+.options a{
+  text-decoration:none;
+  color:#ff6600;
+  font-weight:bold;
+}
+
+/* Button */
+button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:12px;
+  background:#ff6600;
+  color:white;
+  font-size:20px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#e55d00;
+}
+
+/* Signup */
+.signup-text{
+  text-align:center;
+  margin-top:20px;
+}
+
+.signup-text a{
+  color:#ff6600;
+  font-weight:bold;
+  text-decoration:none;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .container{
+    grid-template-columns:1fr;
+  }
+
+  .left-section{
+    display:none;
+  }
+
+  .right-section{
+    padding:30px;
+  }
+}
+
+@media(max-width:500px){
+  .login-box h2{
+    font-size:28px;
+  }
+
+  .options{
+    flex-direction:column;
+    gap:10px;
+  }
+}
+
+/* Home Button */
+/* ================= GO HOME BUTTON ================= */
+/* ================= RIGHT SECTION LAYOUT FIX ================= */
+.right-section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  position: relative;
+  min-height: 100%;
+}
+
+/* ================= GO HOME BUTTON AT BOTTOM ================= */
+.home-text {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: auto;
+  text-align: center;
+}
+
+.home-text a {
+  display: inline-block;
+  text-decoration: none;
+  color: #374151;
+  font-size: 16px;
+  font-weight: bold;
+  padding: 12px 24px;
+  border: 2px solid #d1d5db;
+  border-radius: 12px;
+  background: #ffffff;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+/* Hover Effect */
+.home-text a:hover {
+  background: #ff6600;
+  color: white;
+  border-color: #ff6600;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(255, 102, 0, 0.3);
+}
+
+/* Click Effect */
+.home-text a:active {
+  transform: scale(0.98);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .right-section {
+    min-height: 100vh;
+    padding-bottom: 100px;
+  }
+
+  .home-text {
+    bottom: 25px;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-text a {
+    font-size: 14px;
+    padding: 10px 18px;
+  }
+}
